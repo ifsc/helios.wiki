@@ -1,1 +1,0 @@
-A necessidade de um sistema de votação on-line para o IFSC era uma das demandas do PDTI de 2013.
